@@ -133,7 +133,7 @@ Other people's open-source projects I have contributed to.
 
 ${(await getCollection('contributions'))
   .sort((a, b) => a.data.order - b.data.order)
-  .map(({ data }) => `- [${data.repo}](${data.url}) (${monthYear(data.date)}): ${data.line}`)
+  .map(({ data }) => `- [${data.repo}](https://github.com/${data.repo}) (${monthYear(data.date)}): ${data.line}`)
   .join('\n')}
 
 ## Tinkering

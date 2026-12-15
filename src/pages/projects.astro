@@ -100,7 +100,7 @@ const schema = [
           <li class="row">
             <span class="when">{monthYear(data.date)}</span>
             <span class="what">
-              <a {...external(data.url)}>{data.repo}</a>
+              <a {...external(`https://github.com/${data.repo}`)}>{data.repo}</a>
               <span>
                 {linked(sentence(data.line)).map((part) =>
                   part.href ? <a {...external(part.href)}>{part.text}</a> : part.text,

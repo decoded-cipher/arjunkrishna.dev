@@ -4,31 +4,27 @@
     "repo": "federated-ads/spec",
     "date": "2026-10",
     "order": 0,
-    "line": "an open, federated, owner-controlled protocol for advertising on the open web, co-authored with [Suneesh Rajan](https://www.linkedin.com/in/suneeshtr/).",
-    "url": "https://github.com/federated-ads/spec"
+    "line": "an open, federated, owner-controlled protocol for advertising on the open web, co-authored with [Suneesh Rajan](https://www.linkedin.com/in/suneeshtr/)."
   },
   {
     "id": "bridgy-fed",
     "repo": "snarfed/bridgy-fed",
     "date": "2026-10",
     "order": 1,
-    "line": "a bridge between the fediverse and Bluesky.",
-    "url": "https://github.com/snarfed/bridgy-fed/pull/2750"
+    "line": "a bridge between the fediverse and Bluesky."
   },
   {
     "id": "cirrus",
     "repo": "ascorbic/cirrus",
     "date": "2026-09",
     "order": 2,
-    "line": "a single-user ATProto PDS that runs on a Cloudflare Worker.",
-    "url": "https://github.com/ascorbic/cirrus/pull/250"
+    "line": "a single-user ATProto PDS that runs on a Cloudflare Worker."
   },
   {
     "id": "nocodb",
     "repo": "nocodb/nocodb",
     "date": "2026-06",
     "order": 3,
-    "line": "a free, self-hostable alternative to Airtable.",
-    "url": "https://github.com/nocodb/nocodb/pull/14170"
+    "line": "a free, self-hostable alternative to Airtable."
   }
 ]
