@@ -8,4 +8,4 @@ links:
   source: https://github.com/decoded-cipher/makleen
 ---
 
-Reclaim your Mac from developer clutter. A 65 KB CLI that finds stale tool caches, idle build folders and leftovers of deleted apps, and cleans only what you tick. Installs with Homebrew, and AI agents can run it too.
+Reclaim your Mac from developer clutter. An 85 KB CLI that finds stale caches, idle builds, unused VMs and what deleted apps and AI agents leave behind, and cleans only what you tick. Installs with Homebrew.
