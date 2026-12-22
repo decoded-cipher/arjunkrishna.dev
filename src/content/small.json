@@ -1,5 +1,20 @@
 [
   {
+    "id": "morse-trainer",
+    "name": "Morse Trainer",
+    "date": "2026-12",
+    "line": "learn Morse code by ear and by key, with a mock of India's ham radio exam.",
+    "url": "https://morse.arjunkrishna.dev"
+  },
+  {
+    "id": "makdok",
+    "name": "Makdok",
+    "date": "2026-12",
+    "line": "network speed, CPU, memory, disk and chip temp in the Mac menu bar.",
+    "url": "https://github.com/decoded-cipher/makdok",
+    "releases": true
+  },
+  {
     "id": "inovus-email-worker",
     "name": "inovus-email-worker",
     "date": "2026-05",
