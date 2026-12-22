@@ -1,7 +1,7 @@
 ---
 name: NetMon
 date: "2026-02"
-order: 11
+order: 7
 stack: Go, SQLite, Vue, Docker
 releases: true
 links:
