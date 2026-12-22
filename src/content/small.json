@@ -15,6 +15,14 @@
     "releases": true
   },
   {
+    "id": "makleen",
+    "name": "Makleen",
+    "date": "2026-10",
+    "line": "finds what's eating a developer's Mac, and cleans only what you tick.",
+    "url": "https://github.com/decoded-cipher/makleen",
+    "releases": true
+  },
+  {
     "id": "inovus-email-worker",
     "name": "inovus-email-worker",
     "date": "2026-05",
