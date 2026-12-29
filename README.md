@@ -21,6 +21,7 @@ bun run preview
 | `src/content/projects/*.md` | Projects — `featured` and `homeLine` put one on the home page |
 | `src/content/small.json` | Tinkering |
 | `src/content/contributions.json` | Contributions |
+| `src/content/releases.json` | One line per release |
 | `src/content/medium.json` | Medium posts |
 | `src/site.ts` | Name, title, descriptions, profiles, topics |
 | `assets/portrait-2.jpg` | Portrait |

@@ -32,6 +32,8 @@ const plain = (markdown: string) =>
     .replace(/\p{Extended_Pictographic}\uFE0F?/gu, '')
     .trim();
 
+const sentence = (text: string) => `${text.charAt(0).toUpperCase()}${text.slice(1)}${/[.!?…]$/.test(text) ? '' : '.'}`;
+
 // GitHub's rendered notes, without its classes and data attributes, and with headings one level down
 // so they sit under the page's own title.
 const tidy = (html = '') =>
@@ -48,15 +50,22 @@ const unlink = (html: string, repo: string) =>
     '$1',
   );
 
-// The part of the release name after "—", unless it is only a date; otherwise the first paragraph of the notes.
+// For a release with no line in releases.json: the part of its name after "—", unless that is only a date;
+// otherwise the first sentence of its notes, from their opening paragraph or list item.
 function summary({ name, body }: GitHubRelease) {
   const subtitle = name?.split(' — ')[1];
-  if (subtitle && !/\d{4}$/.test(subtitle)) return `${subtitle.charAt(0).toUpperCase()}${subtitle.slice(1)}.`;
-  const paragraph = (body ?? '')
-    .split(/\n\s*\n/)
-    .map((block) => block.trim())
-    .find((block) => block && !/^(#|[-*+] |\d+\. |\||>|```|---)/.test(block));
-  return paragraph ? clip(plain(paragraph), 160) : undefined;
+  if (subtitle && !/\d{4}$/.test(subtitle)) return sentence(subtitle);
+  const opening = (body ?? '')
+    .replace(/\r/g, '')
+    .replace(/```[\s\S]*?```/g, '')
+    .replace(/^(?:#.*|\*\*[^*]+\*\*|-{3,}|[|>].*)[ \t]*$/gm, '\n')
+    .trim()
+    .split(/\n\s*\n|\n(?=\s*(?:[-*+]|\d+\.) )/)[0]
+    .replace(/^(?:[-*+]|\d+\.) +/, '')
+    .replace(/^[0-9a-f]{40} /, '')
+    .replace(/^(?:feat|fix|docs|chore|refactor|perf|style|test|build|ci|revert)(?:\([^)]*\))?!? ?: */, '');
+  const [first] = plain(opening).split(/(?<=[.!?])\s+/);
+  return first ? sentence(clip(first, 160)) : undefined;
 }
 
 // CI passes GITHUB_TOKEN; locally, borrow the GitHub CLI's token so builds don't hit the anonymous rate limit.
@@ -97,16 +106,18 @@ async function fetchReleases(project: string, url: string): Promise<Release[]> {
   }
 
   const { private: hidden } = (await meta.json()) as { private: boolean };
+  const lines = new Map((await getCollection('releases')).map(({ id, data }) => [id, data.line]));
   return ((await res.json()) as GitHubRelease[])
     .filter((release) => !release.draft)
-    .map((release) => ({
-      slug: `${repo.split('/')[1]}-${release.tag_name}`.toLowerCase(),
+    .map((release) => ({ release, slug: `${repo.split('/')[1]}-${release.tag_name}`.toLowerCase() }))
+    .map(({ release, slug }) => ({
+      slug,
       name: repo.split('/')[1],
       repo,
       tag: release.tag_name,
       url: release.html_url,
       date: new Date(release.published_at),
-      summary: summary(release),
+      summary: lines.get(slug) ?? summary(release),
       notes: hidden ? unlink(tidy(release.body_html), repo) : tidy(release.body_html),
       private: hidden,
     }));

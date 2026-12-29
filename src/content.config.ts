@@ -47,6 +47,11 @@ const contributions = defineCollection({
   }),
 });
 
+const releases = defineCollection({
+  loader: file('src/content/releases.json'),
+  schema: z.object({ line: z.string() }),
+});
+
 const external = z.object({
   title: z.string(),
   date: z.coerce.date(),
@@ -65,4 +70,4 @@ const medium = defineCollection({
   schema: external,
 });
 
-export const collections = { projects, small, contributions, inovus, medium };
+export const collections = { projects, small, contributions, releases, inovus, medium };
