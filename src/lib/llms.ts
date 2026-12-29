@@ -148,7 +148,7 @@ ${(await allReleases())
 
 ## Blog
 
-Essays and notes, mostly about software, learning and the internet. Most are published on Inovus Blogs; the older ones on Medium.
+Essays and notes, mostly about software, learning and the internet. Most are published on Inovus Blogs; a few are on Medium.
 
 ${posts
   .map((post) => `- ${isoDay(post.date)} — [${post.title}](${post.url})${post.source ? ` (${post.source})` : ''}: ${post.excerpt}`)

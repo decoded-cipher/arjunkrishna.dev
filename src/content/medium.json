@@ -1,5 +1,13 @@
 [
   {
+    "id": "iris-open-source-image-editor",
+    "title": "Iris: An Open-Source Image Editor for Ghost and Beyond",
+    "date": "2026-12-29",
+    "url": "https://medium.com/inovus-labs-iedc/iris-open-source-image-editor-for-ghost-2e0911a23fec",
+    "excerpt": "I wanted something open-source, lightweight, and, more importantly, something that wasn't limited to Ghost.",
+    "image": "https://cdn-images-1.medium.com/v2/resize:fit:1024/1*m0kLtjs3XAvIDlDXrT8rYA.jpeg"
+  },
+  {
     "id": "the-hidden-life-of-an-email",
     "title": "The Hidden Life of an Email: Alice Writes, Bob Reads",
     "date": "2025-09-22",
