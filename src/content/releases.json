@@ -27,7 +27,6 @@
   { "id": "bitnerve-v1.0.0", "line": "Weekend prototype: an AI model trades crypto futures with simulated money." },
   { "id": "auto-changelog-v1.1.0", "line": "Can open a pull request for the changelog instead of pushing it." },
   { "id": "auto-changelog-v1.0.0", "line": "A GitHub Action that turns your commits into a readable changelog with AI, with no extra API key." },
-  { "id": "inovus-ama-v1.0.0", "line": "A RAG assistant that answers questions about Inovus Labs from its own documents, using Gemini and Pinecone." },
   { "id": "mgu-result-scraper-v3.2", "line": "Handles skipped subjects, and works out grades when the university doesn't give them." },
   { "id": "mgu-result-scraper-v3.1", "line": "Copes with results that aren't available, and adds a sheet for the college's NAAC reports." },
   { "id": "mgu-result-scraper-v3.0", "line": "Reads the marks themselves, and builds mark lists and result graphs for teachers." },

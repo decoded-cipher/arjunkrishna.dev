@@ -3,7 +3,6 @@ name: Inovus AMA
 date: "2025-06"
 order: 11
 stack: TypeScript, Cloudflare Workers, Hono, Gemini, Pinecone, Nuxt
-releases: true
 links:
   site: https://ama.inovuslabs.org
   source: https://github.com/decoded-cipher/inovus-ama
