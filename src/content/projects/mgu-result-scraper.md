@@ -4,6 +4,7 @@ date: "2022-06"
 order: 13
 homeLine: fetched exam results from the university portal and emailed every student theirs as a PDF.
 stack: Node.js, Playwright, MongoDB, RabbitMQ, ExcelJS
+releases: true
 links:
   source: https://github.com/decoded-cipher/mgu-result-scraper
   writeup: https://blog.inovuslabs.org/mgu-result-scrapper/

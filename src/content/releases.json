@@ -4,6 +4,7 @@
   { "id": "nova-v1.0.2", "line": "Fixes for full-screen diagrams, the home page's tags and the sign-in popup." },
   { "id": "nova-v1.0.1", "line": "An account button for members, full-screen diagrams and many phone fixes." },
   { "id": "nova-v1.0.0", "line": "A Ghost theme with light and dark modes, its own search, code highlighting, diagrams, post series and browser notifications." },
+  { "id": "morse-trainer-v1.0.0", "line": "Learn, receive and send Morse code in the browser, with a mock of India's ham radio exam." },
   { "id": "makdok-v1.0.1", "line": "Gives the Mac menu bar monitor its own app icon." },
   { "id": "makleen-v0.5.0", "line": "Frees space held by virtual machines and stale Rust builds, skips anything in use, and no longer deletes Terraform backend settings." },
   { "id": "makleen-v0.4.0", "line": "Clears worktrees, temp folders and clones that AI coding agents leave behind." },
@@ -25,5 +26,11 @@
   { "id": "bitnerve-v2.0.0", "line": "Rebuilt as an MCP server that Claude Code trades through with simulated money, while the engine enforces the risk limits and handles the exits." },
   { "id": "bitnerve-v1.0.0", "line": "Weekend prototype: an AI model trades crypto futures with simulated money." },
   { "id": "auto-changelog-v1.1.0", "line": "Can open a pull request for the changelog instead of pushing it." },
-  { "id": "auto-changelog-v1.0.0", "line": "A GitHub Action that turns your commits into a readable changelog with AI, with no extra API key." }
+  { "id": "auto-changelog-v1.0.0", "line": "A GitHub Action that turns your commits into a readable changelog with AI, with no extra API key." },
+  { "id": "inovus-ama-v1.0.0", "line": "A RAG assistant that answers questions about Inovus Labs from its own documents, using Gemini and Pinecone." },
+  { "id": "mgu-result-scraper-v3.2", "line": "Handles skipped subjects, and works out grades when the university doesn't give them." },
+  { "id": "mgu-result-scraper-v3.1", "line": "Copes with results that aren't available, and adds a sheet for the college's NAAC reports." },
+  { "id": "mgu-result-scraper-v3.0", "line": "Reads the marks themselves, and builds mark lists and result graphs for teachers." },
+  { "id": "mgu-result-scraper-v2.0", "line": "Emails students their results as secure PDFs." },
+  { "id": "mgu-result-scraper-v1.0", "line": "Opens the MG University results page for each student and saves a screenshot of every result." }
 ]

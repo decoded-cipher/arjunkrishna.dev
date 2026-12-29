@@ -4,7 +4,9 @@
     "name": "Morse Trainer",
     "date": "2026-12",
     "line": "learn Morse code by ear and by key, with a mock of India's ham radio exam.",
-    "url": "https://morse.arjunkrishna.dev"
+    "url": "https://morse.arjunkrishna.dev",
+    "source": "https://github.com/decoded-cipher/morse-trainer",
+    "releases": true
   },
   {
     "id": "makdok",

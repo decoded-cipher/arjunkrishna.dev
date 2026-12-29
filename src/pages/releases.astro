@@ -10,7 +10,7 @@ import { site } from '../site';
 
 const releases = await allReleases();
 const updated = (await lastmod())['/releases'];
-const description = 'Releases of the open-source projects Arjun Krishna maintains, newest first.';
+const description = "Releases of Arjun Krishna's projects, newest first.";
 
 const schema = [
   page('CollectionPage', '/releases', `Releases — ${site.name}`, description, {
@@ -39,7 +39,7 @@ const schema = [
     <div class="intro">
       <h1>Releases</h1>
       <p>
-        Tagged versions of the <a href={path('/projects')}>projects</a> I still ship, newest first, with their notes from
+        Tagged versions of my <a href={path('/projects')}>projects</a>, newest first, with their notes from
         GitHub. There is an <a href={path('/releases/rss.xml')}>RSS feed</a>.
       </p>
     </div>

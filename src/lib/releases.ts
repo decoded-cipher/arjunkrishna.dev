@@ -108,7 +108,7 @@ async function fetchReleases(project: string, url: string): Promise<Release[]> {
   const { private: hidden } = (await meta.json()) as { private: boolean };
   const lines = new Map((await getCollection('releases')).map(({ id, data }) => [id, data.line]));
   return ((await res.json()) as GitHubRelease[])
-    .filter((release) => !release.draft)
+    .filter((release) => !release.draft && /^v?\d+\.\d/.test(release.tag_name))
     .map((release) => ({ release, slug: `${repo.split('/')[1]}-${release.tag_name}`.toLowerCase() }))
     .map(({ release, slug }) => ({
       slug,
@@ -128,7 +128,7 @@ async function load() {
   const small = await getCollection('small', ({ data }) => data.releases);
   const repos = [
     ...projects.map(({ data }) => [data.name, data.links.source ?? ''] as const),
-    ...small.map(({ data }) => [data.name, data.url] as const),
+    ...small.map(({ data }) => [data.name, data.source ?? data.url] as const),
   ];
   return (await Promise.all(repos.map(([project, url]) => fetchReleases(project, url))))
     .flat()

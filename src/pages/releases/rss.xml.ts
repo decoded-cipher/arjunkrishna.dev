@@ -8,7 +8,7 @@ export async function GET(context: APIContext) {
   const releases = await allReleases();
   return rss({
     title: `Releases — ${site.name}`,
-    description: 'Tagged versions of the projects I still ship.',
+    description: 'Tagged versions of my projects.',
     site: new URL(import.meta.env.BASE_URL, context.site).href,
     xmlns: { atom: 'http://www.w3.org/2005/Atom' },
     customData: [
