@@ -3,7 +3,7 @@ name: BitNerve
 date: "2025-10"
 order: 7
 featured: true
-homeLine: an agentic trading system where Claude agents trade perpetual futures over MCP, inside a deterministic risk engine, they can't override.
+homeLine: an agentic trading system where Claude agents trade perpetual futures over MCP, inside a deterministic risk engine they can't override.
 stack: TypeScript, Claude Code via MCP, PostgreSQL, Nuxt
 releases: true
 links:
