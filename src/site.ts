@@ -3,9 +3,9 @@ export const site = {
   title: 'Arjun Krishna — Software Engineer | System Design & Distributed Systems',
   tagline: 'Engineer / Tinkerer / Occasional writer',
   description:
-    'Software engineer in Kerala, working on system design and distributed systems. I build things now and then, mentor at Inovus Labs, and write about craft.',
+    'Software engineer in Kerala who builds systems, at work and now and then for myself. I mentor at Inovus Labs, run its infrastructure, and write about craft and the web.',
   summary:
-    'Arjun Krishna is a senior software engineer at Johnson & Johnson, based in Kerala, India, working on system design and distributed systems. He mentors at Inovus Labs, builds things like Nodrix and Reelity now and then, and writes about software, learning and the internet.',
+    'Arjun Krishna is a senior software engineer at Johnson & Johnson, based in Kerala, India, who builds systems, at work and now and then his own, like Nodrix and Fenris. He mentors at Inovus Labs, looks after its infrastructure, and writes about software, learning and where the web is going.',
   email: 'mail@arjunkrishna.dev',
   licence: { name: 'CC BY-SA 4.0', url: 'https://creativecommons.org/licenses/by-sa/4.0/' },
   handle: 'decoded-cipher',
