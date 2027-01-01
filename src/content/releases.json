@@ -1,4 +1,5 @@
 [
+  { "id": "nova-v1.1.0", "line": "Posts first published on sites like Medium link back to the original, author pages can show one tag's posts, and posts with three or more authors read better." },
   { "id": "iris-v0.1.1", "line": "Redacting now hides even tiny areas and always removes the photo's location." },
   { "id": "iris-v0.1.0", "line": "An image editor you can add to any website or Ghost, with nine tools including crop, filters, drawing, text and redaction." },
   { "id": "nova-v1.0.2", "line": "Fixes for full-screen diagrams, the home page's tags and the sign-in popup." },
