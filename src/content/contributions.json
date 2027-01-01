@@ -1,37 +1,44 @@
 [
   {
+    "id": "ghost",
+    "repo": "TryGhost/Ghost",
+    "date": "2026-12",
+    "order": 0,
+    "line": "an open-source platform for publishing and newsletters."
+  },
+  {
     "id": "kalotyp",
     "repo": "magicpages/kalotyp",
     "date": "2026-12",
-    "order": 0,
+    "order": 1,
     "line": "a free, open-source image editor for Ghost."
   },
   {
     "id": "federated-ads",
     "repo": "federated-ads/spec",
     "date": "2026-10",
-    "order": 1,
+    "order": 2,
     "line": "an open, federated, owner-controlled protocol for advertising on the open web, co-authored with [Suneesh Rajan](https://www.linkedin.com/in/suneeshtr/)."
   },
   {
     "id": "bridgy-fed",
     "repo": "snarfed/bridgy-fed",
     "date": "2026-10",
-    "order": 2,
+    "order": 3,
     "line": "a bridge between the fediverse and Bluesky."
   },
   {
     "id": "cirrus",
     "repo": "ascorbic/cirrus",
     "date": "2026-09",
-    "order": 3,
+    "order": 4,
     "line": "a single-user ATProto PDS that runs on a Cloudflare Worker."
   },
   {
     "id": "nocodb",
     "repo": "nocodb/nocodb",
     "date": "2026-06",
-    "order": 4,
+    "order": 5,
     "line": "a free, self-hostable alternative to Airtable."
   }
 ]
