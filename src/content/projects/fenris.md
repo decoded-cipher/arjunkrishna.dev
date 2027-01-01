@@ -2,6 +2,8 @@
 name: Fenris
 date: "2026-11"
 order: 0
+featured: true
+homeLine: one connection made from all the ones you have. Wi-Fi, Ethernet, 5G and tethered phones, bonded over Multipath QUIC into one encrypted tunnel.
 stack: Rust, Multipath QUIC, nftables, OpenWrt, Svelte, Tauri
 links:
   site: https://fenris.network
