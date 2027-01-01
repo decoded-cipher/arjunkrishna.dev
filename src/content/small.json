@@ -32,13 +32,6 @@
     "url": "https://github.com/decoded-cipher/inovus-email-worker"
   },
   {
-    "id": "watch_bro",
-    "name": "watch_bro",
-    "date": "2026-03",
-    "line": "a Telegram bot that keeps track of the films and shows you watch.",
-    "url": "https://github.com/decoded-cipher/watch_bro"
-  },
-  {
     "id": "auto-changelog",
     "name": "auto-changelog",
     "date": "2025-12",
