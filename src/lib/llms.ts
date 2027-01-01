@@ -28,6 +28,7 @@ async function bio() {
       /<Quote source="([^"]+)" href="([^"]+)" year=\{(\d+)\}>\s*([\s\S]*?)\s*<\/Quote>/g,
       (_, source, href, year, text) => `> ${text}\n>\n> — from [${source}](${href}), ${year}`,
     )
+    .replace(/\]\((\/[^)]*)\)/g, (_, to) => `](${absolute(to)})`)
     .replace(/\n{3,}/g, '\n\n')
     .trim();
 }
