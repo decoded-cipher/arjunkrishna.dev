@@ -1,1 +1,5 @@
-<aside class="margin"><slot /></aside>
+---
+const { side = 'left' } = Astro.props;
+---
+
+<aside class:list={['margin', { right: side === 'right' }]}><slot /></aside>

@@ -23,7 +23,7 @@ async function bio() {
   const mdx = await readFile('src/content/home.mdx', 'utf8');
   return mdx
     .replace(/^import .*$/gm, '')
-    .replace(/<Margin>[\s\S]*?<\/Margin>/g, '')
+    .replace(/<Margin[^>]*>[\s\S]*?<\/Margin>/g, '')
     .replace(
       /<Quote source="([^"]+)" href="([^"]+)" year=\{(\d+)\}>\s*([\s\S]*?)\s*<\/Quote>/g,
       (_, source, href, year, text) => `> ${text}\n>\n> — from [${source}](${href}), ${year}`,

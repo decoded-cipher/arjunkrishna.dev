@@ -229,6 +229,12 @@ main {
   color: var(--muted);
 }
 
+.grid > .margin.right {
+  grid-column: 3;
+  max-width: 170px;
+  text-align: left;
+}
+
 .margin a {
   text-decoration: none;
 }
@@ -259,7 +265,7 @@ main {
 
 .portrait {
   grid-column: 3;
-  grid-row: 1 / span 4;
+  grid-row: 1 / span 2;
   width: 100%;
   max-width: 300px;
   margin: 0;
@@ -660,6 +666,16 @@ main {
     max-width: 280px;
   }
 
+  .grid > .margin.right {
+    grid-column: 2;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0 1rem;
+    max-width: none;
+    margin-top: -0.75rem;
+    padding-top: 0;
+  }
+
   .row > .aside {
     display: none;
   }
@@ -741,6 +757,12 @@ main {
     padding-top: 0;
     text-align: left;
     font-size: 0.875rem;
+  }
+
+  .grid > .margin.right {
+    grid-column: 1;
+    max-width: none;
+    margin: -0.9rem 0 0;
   }
 
   .masthead h1 {
