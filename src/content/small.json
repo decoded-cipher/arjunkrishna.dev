@@ -73,5 +73,12 @@
     "date": "2021-05",
     "line": "mining Ethereum, Monero and Duino-Coin on Google Colab notebooks.",
     "url": "https://github.com/decoded-cipher/Colab-Crypto-Mining"
+  },
+  {
+    "id": "colab-render-farm",
+    "name": "Colab-Render-Farm",
+    "date": "2021-05",
+    "line": "renders Blender scenes and animations on Google Colab's free GPUs.",
+    "url": "https://github.com/decoded-cipher/Colab-Render-Farm"
   }
 ]
